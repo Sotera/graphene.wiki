@@ -5,7 +5,7 @@
 1. [How to install Graphene](Installing Graphene)
 
 ### Using Graphene:
-Graphene User Guide.doc
+[Graphene User Guide.docx](https://www.dropbox.com/s/5so9pein1i2r959/Graphene%20User%20Guide.docx)
 
 ### Helpful Notes for Developers:
 * [[REST End Points]]
