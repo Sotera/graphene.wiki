@@ -12,7 +12,7 @@ Graphene User Guide.doc
 * [[Installing MSSQL dependency]]
 
 ### Cheat Sheets:
-* HTML
-* Maven
-* RDBMS
-* Tapestry
+* [HTML](https://github.com/Sotera/graphene/wiki/Cheat-Sheet-HTML)
+* [Maven](https://github.com/Sotera/graphene/wiki/Cheat-Sheet-Maven)
+* [RDBMS](https://github.com/Sotera/graphene/wiki/Cheat-Sheet-RDBMS)
+* [Tapestry](https://github.com/Sotera/graphene/wiki/Cheat-Sheet-Tapestry)
