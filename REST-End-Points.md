@@ -231,7 +231,7 @@
 	<tr>
 		<td>
 			@GET<br>
-			@Path("entities")<br>
+			@Path("/entities")<br>
 			@Produces("application/json")
 		</td>
 		<td>
@@ -279,7 +279,7 @@
 	<tr>
 		<td>
 			@GET<br>
-			@Path("testxml")<br>
+			@Path("/testxml")<br>
 			@Produces("application/xml")
 		</td>
 		<td>
