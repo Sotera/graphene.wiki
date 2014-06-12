@@ -24,6 +24,6 @@ The other way can be achieved in Windows by:
 and again, `<TOMCAT_DIR>` is the entire file path to where you unzipped the initial apache-tomcat-7.0.x.zip.
 
 ### Adding the Enron database to Tomcat
-The Graphene-Enron example currently uses a subset of the Enron dataset. You can download it [here](www.google.com) (Note: not yet implemented)
+The Graphene-Enron example currently uses a subset of the Enron dataset. You can download it [here](https://www.dropbox.com/s/tngbphxqgvfes11/enron.zip).
 
 Unzip the `enron.zip` at `<TOMCAT_DIR>` so that you can find `enrondb.data` at &lt;TOMCAT_DIR&gt;/enron/enrondb.data
