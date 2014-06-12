@@ -5,7 +5,10 @@
 1. [How to install Graphene](Installing Graphene)
 
 ### Using Graphene:
-[Graphene User Guide.docx](https://www.dropbox.com/s/5so9pein1i2r959/Graphene%20User%20Guide.docx)
+[Graphene User Guide.docx](https://www.dropbox.com/s/5so9pein1i2r959/Graphene%20User%20Guide.docx).<br>
+[Movie - Querying and Charting](https://www.dropbox.com/s/s2u2gtdwzro0xkt/Graphene-kiva-tasha-1-query%2Cchart.wmv).<br>
+[Movie - The Entity Graph](https://www.dropbox.com/s/zhwkvl6d3woydeg/Graphene-kiva-tasha-2-graph.wmv).
+
 
 ### Helpful Notes for Developers:
 * [[REST End Points]]
