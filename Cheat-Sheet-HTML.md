@@ -6,7 +6,7 @@ e.g for "\&nbsp;" use this:
 <!DOCTYPE html [<!ENTITY nbsp "&#160;">]>
 ```
 
-To include several entity declarations, do it this:
+To include several entity declarations, do this instead:
 ```code
 <!DOCTYPE html [<!ENTITY nbsp "&#160;"> <!ENTITY copy "&#169;">  <!ENTITY bull "&#8226;"> ]>
 ```
