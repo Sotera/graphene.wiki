@@ -1,5 +1,5 @@
 ### Getting Started
-Tapestry (T5) has two main parts: the IOC, which can be used on it's own, 
+Tapestry (T5) has two main parts: the IOC, which can be used on its own, 
 and Tapestry core, which is a web application framework.
 
 We use T5 IOC as the main IOC framework across all modules in graphene-parent and customer modules.
