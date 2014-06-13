@@ -1,4 +1,4 @@
-### Debugging maven:
+### Debugging maven
 
 ```bash
 $ mvn dependency:tree
@@ -18,7 +18,7 @@ To disable the "Terminate Batch Job Y/N" prompt when canceling a running mvn com
 $ mvn jetty:run < nul
 ```
 
-### Maven tests:
+### Maven tests
 
 The Maven build lifecycle now includes the "integration-test" phase for running integration tests, which are run separately from the unit tests run during the "test" phase. It runs after "package", so if you run `mvn verify`, `mvn install`, or `mvn deploy`, integration tests will be run along the way. If you want to skip tests, add `-DskipTests=true` to the end of your command.
 
