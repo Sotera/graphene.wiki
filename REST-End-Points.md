@@ -685,6 +685,7 @@
 			@Produces("application/json")
 		</td>
 		<td>
+String sessionJSONdata
 		</td>
 	</tr>
 </table>
