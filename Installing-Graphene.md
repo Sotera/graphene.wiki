@@ -27,14 +27,14 @@ Execute the included build script to automatically run the necessary Maven comma
 $ cd /Git/Graphene-Projects/vande/
 $ ./vande/BuildAll.bat
 ```
-
+---
 When that is done, build `Graphene-Parent`, the core of the Graphene application.
 Execute the included build script to automatically run the necessary Maven commands.
 ```bash
 $ cd /Git/Graphene-Projects/graphene/
 $ ./graphene-parent/BuildAll.bat
 ```
-
+---
 Next, you will have to build the implementation project of Graphene (in this case, Graphene-Enron).
 Execute the included build script to automatically run the necessary Maven commands.
 ```bash
@@ -47,9 +47,17 @@ When this completes, it will produce a .WAR file in `C:/Git/Graphene-Projects/gr
 $ cd C:/Git/Graphene-Projects/graphene-enron/graphene-enron/
 $ move ./graphene-enron-web/target/graphene-enron-web.war %CATALINA_HOME%/webapps/
 ```
-
+---
 Now with the resulting .WAR file in place, it is now time to start up the server and run the webapp.
 ```bash
 $ cd %CATALINA_HOME%/bin
 $ ./startup.bat
 ```
+
+Once the server has finished loading up all the records into memory, navigate your browser to
+```
+http://localhost:8080/graphene-enron-web/enron.html
+```
+to view the webapp.
+
+Read the [user guide](https://www.dropbox.com/s/5so9pein1i2r959/Graphene%20User%20Guide.docx) to understand how to use Graphene.
