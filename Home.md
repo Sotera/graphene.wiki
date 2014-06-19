@@ -2,8 +2,9 @@
 
 [Executive Summary](https://www.dropbox.com/s/t8h4v7m1cjwy66m/Graphene%20ExecSum.docx)
 ### Getting Started:
-1. [How to install and set up Apache Tomcat 7](Installing Apache Tomcat)
-1. [How to install Graphene](Installing Graphene)
+You can follow the [[Quick Start Guide]] for a quick and easy installation, or you can refer to the following in-depth documents: <br>
+1. [How to install and set up Apache Tomcat 7](Installing Apache Tomcat)<br>
+2. [How to install Graphene](Installing Graphene)
 
 ### Using Graphene:
 1. [Graphene User Guide.docx](https://www.dropbox.com/s/5so9pein1i2r959/Graphene%20User%20Guide.docx).
