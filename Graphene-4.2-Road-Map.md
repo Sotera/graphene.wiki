@@ -27,4 +27,4 @@
 
 * ## Open Source Improvements
   * Updates applied to Walker demo
-
+  * Online demo running on AWS
