@@ -13,6 +13,8 @@
 * ## Technical Improvements
   * Geospatial display
     * OpenStreetMaps map server integration for 2D display
+  * Interactive UI Improvements
+    * Right click context menu for drilling up and down, and tagging entities
   * Big Data display capabilities
     * Progressive display of large lists
     * Progressive display/clustering of large graphs
