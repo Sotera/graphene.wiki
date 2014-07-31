@@ -1,5 +1,6 @@
 # Graphene 4.3 Road Map
-* ## Functional Improvements
+
+## Functional Improvements
   * Strategic Level Analytics
     * Time and Frequency domain analytics (to detect patterns)
   * External Interoperability
@@ -16,7 +17,8 @@
   * Live Data Enhancement
     * Integrate a language translation tool
     * Unit Conversion
-* ## Technical Improvements
+
+## Technical Improvements
   * Explore OSS memory caches in place or existing home brew system (Memcache, etc)
   * Interactive UI Improvements
     * Add additional features to enhance narrative displays
@@ -27,11 +29,11 @@
   * Runtime merging of federated search results
   * Improved Data Model generalization
 
-* ## Enterprise Improvements
+## Enterprise Improvements
   * Data permissions
   * Administrator control panel for users, groups, service status, etc.
 
-* ## Open Source Improvements
+## Open Source Improvements
   * Updates applied to Walker demo and Data Application Guide
   * Guide to creating a service to contribute to federated search. (based on 3rd party site like Wikipedia or Google)
   * Full Maven Archetype for Quickstart
