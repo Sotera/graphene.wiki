@@ -28,6 +28,7 @@
     * Using Akka, Storm, etc (medium amount of work, depends on what we want to become familiar with)
   * Runtime merging of federated search results
   * Improved Data Model generalization
+  * User driven server side layouts (allowing Gephi style layout parameters and styling)
 
 ## Enterprise Improvements
   * Data permissions
