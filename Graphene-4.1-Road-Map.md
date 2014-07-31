@@ -1,5 +1,5 @@
 # Graphene 4.1 Road Map
-* ## Functional Improvements
+## Functional Improvements
   * Search Improvements
     * Improved and redesigned main search page
       * Entity and Event starting points
@@ -7,7 +7,7 @@
   * Entity resolution tools
     * Entity Extraction applied to narratives (Stanford or MITIE adapters/hooks to call into those services if available)
 
-* ## Technical Improvements
+## Technical Improvements
   * Standard EventViewer and EntityViewer pages moved into core (prototype demoed)
   * Reusable and extendable UI components
     * Better use of JQuery, JQuery plugins (like DataTables), D3, Three.js and Cytoscape.js
@@ -18,13 +18,13 @@
   * Explore nonembedded graph database options
     * TitanDB
 
-* ## Enterprise Improvements
+## Enterprise Improvements
   * Optional “No Security” option
   * Redirection to original request after successful login or registration (complete)
   * Bookmark-able URLs (Restful page full displays, not just REST resources.  Currently being used in one customer implementation)
   * Jenkins CI @ XDATA
 
-* ## Open Source Improvements
+## Open Source Improvements
   * Online demo of Scott Walker (SW) version of Graphene
     * On Github.  Replaces Enron/Kiva
   * Fully contained VM Image download with data, application server and source
