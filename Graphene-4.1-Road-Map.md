@@ -12,6 +12,9 @@
   * Reusable and extendable UI components
     * Better use of JQuery, JQuery plugins (like DataTables), D3, Three.js and Cytoscape.js
     * Tapestry 5 based UI components based on JQuery Datatable integration for Events and Entities
+  * Interactive UI Improvements
+    * Denser information display (less unused whitespace, more metrics and useful components)
+    * More use of off-the-shelf open source charts/time sliders/other JS UI components to replace homebrew versions.
   * Explore nonembedded graph database options
     * TitanDB
 
@@ -26,4 +29,3 @@
     * On Github.  Replaces Enron/Kiva
   * Fully contained VM Image download with data, application server and source
   * Movie of interaction with SW data, with storyline that applies to current media findings of the dataset.  The theme is to show recent and relevant findings and how someone using Graphene on the dataset could find things applicable to the Scott Walker investigation using our tool
-
