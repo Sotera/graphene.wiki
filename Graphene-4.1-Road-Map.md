@@ -1,0 +1,22 @@
+# Graphene 4.1 Road Map
+* Functional Improvements
+  * Search Improvements
+    * Improved and redesigned main search page
+      * Entity and Event starting points
+      * Bulk selector search (for entities or events)
+  * Entity resolution tools
+    * Entity Extraction applied to narratives (Stanford or MITIE adaptors/hooks to call into those services if available)
+* Technical Improvements
+  * Standard EventViewer and EntityViewer pages moved into core (prototype demoed)
+* Enterprise Improvements
+  * Optional “No Security” option
+  * Redirection to original request after successful login or registration (complete)
+  * Bookmark-able URLs (Restful page full displays, not just REST resources.  Currently being used in one customer implementation)
+  * Jenkins CI @ XDATA
+* Open Source Improvements
+  * Online demo of Scott Walker (SW) version of Graphene
+    * On Github.  Replaces Enron/Kiva
+    * Fully contained VM Image download with data, application server and source
+    * Movie of interaction with SW data, with storyline that applies to current media findings of the dataset.  The theme is to show recent and relevant findings and how someone using Graphene on the dataset could find things applicable to the Scott Walker investigation using our tool
+
+
