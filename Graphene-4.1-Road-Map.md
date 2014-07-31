@@ -24,6 +24,6 @@
 * ## Open Source Improvements
   * Online demo of Scott Walker (SW) version of Graphene
     * On Github.  Replaces Enron/Kiva
-    * Fully contained VM Image download with data, application server and source
-    * Movie of interaction with SW data, with storyline that applies to current media findings of the dataset.  The theme is to show recent and relevant findings and how someone using Graphene on the dataset could find things applicable to the Scott Walker investigation using our tool
+  * Fully contained VM Image download with data, application server and source
+  * Movie of interaction with SW data, with storyline that applies to current media findings of the dataset.  The theme is to show recent and relevant findings and how someone using Graphene on the dataset could find things applicable to the Scott Walker investigation using our tool
 
