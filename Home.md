@@ -1,6 +1,6 @@
 ## Welcome to the Graphene wiki!
 
-[Executive Summary](https://www.dropbox.com/s/t8h4v7m1cjwy66m/Graphene%20ExecSum.docx)
+[Executive Summary](https://www.dropbox.com/s/judbrk7n1k1v4uc/Graphene%20ExecSum.pdf)
 ### Getting Started:
 You can follow the [[Quick Start Guide]] for a quick and easy installation, or you can refer to the following in-depth documents: <br>
 <ol>
