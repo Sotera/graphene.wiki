@@ -33,7 +33,7 @@ The Graphene-Walker example currently uses a subset of the Scott Walker dataset 
 
 Unzip the `walker.zip` at `<TOMCAT_DIR>` so that you can find `walkerdb.data` at `<TOMCAT_DIR>/walker/`
 
-### Build WAR File
+### Building the WAR File
 Clone the three Graphene projects as listed below. They do not have to be in the same folder together but for the sake of these instructions, we will assume they are.
 ```
 $ cd C:/Git/Graphene-Projects/
@@ -43,29 +43,27 @@ $ git clone https://github.com/Sotera/vande.git vande
 ```
 
 `Vande` is a dependency of `Graphene-Parent`, so it must be built first.
-Execute the included build script to automatically run the necessary Maven commands. 
+Execute the included build script to automatically run the necessary Maven commands(takes approximately 2 minutes). 
 ```bash
 $ cd /Git/Graphene-Projects/vande/
 $ ./vande/BuildAll.bat
 ```
-Note: takes approximately 2 minutes.
 ---
 When that is done, build `Graphene-Parent`, the core of the Graphene application.
-Execute the included build script to automatically run the necessary Maven commands.
+Execute the included build script to automatically run the necessary Maven commands(takes approximately 10 minutes).
 ```bash
 $ cd /Git/Graphene-Projects/graphene/
 $ ./graphene-parent/BuildAll.bat
 ```
-Note: takes approximately 10 minutes.
 ---
 Next, you will have to build the implementation project of Graphene (in this case, Graphene-Walker).
-Execute the included build script to automatically run the necessary Maven commands.
+Execute the included build script to automatically run the necessary Maven commands(takes approximately 2 minutes).
 ```bash
 $ cd /Git/Graphene-Projects/graphene-walker/graphene-walker/
 $ ./graphene-walker/BuildAll.bat
 ```
 
-When this completes (approximately 2 minutes), it will produce a .WAR file in `C:/Git/Graphene-Projects/graphene-walker/graphene-walker/graphene-walker/graphene-walker-web/target/`. Either copy/paste `graphene-walker-web.war` into %CATALINA_HOME%/webapps or try:
+When this completes, it will produce a .WAR file in `C:/Git/Graphene-Projects/graphene-walker/graphene-walker/graphene-walker/graphene-walker-web/target/`. Either copy/paste `graphene-walker-web.war` into %CATALINA_HOME%/webapps or try:
 ```bash
 $ cd C:/Git/Graphene-Projects/graphene-walker/graphene-walker/graphene-walker/
 $ move ./graphene-walker-web/target/graphene-walker-web.war %CATALINA_HOME%/webapps/
