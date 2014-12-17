@@ -43,21 +43,21 @@ $ git clone https://github.com/Sotera/vande.git vande
 ```
 
 `Vande` is a dependency of `Graphene-Parent`, so it must be built first.
-Execute the included build script to automatically run the necessary Maven commands(takes approximately 2 minutes). 
+Execute the included build script to automatically run the necessary Maven commands (takes approximately 2 minutes). 
 ```bash
 $ cd /Git/Graphene-Projects/vande/
 $ ./vande/BuildAll.bat
 ```
 ---
 When that is done, build `Graphene-Parent`, the core of the Graphene application.
-Execute the included build script to automatically run the necessary Maven commands(takes approximately 10 minutes).
+Execute the included build script to automatically run the necessary Maven commands (takes approximately 10 minutes).
 ```bash
 $ cd /Git/Graphene-Projects/graphene/
 $ ./graphene-parent/BuildAll.bat
 ```
 ---
 Next, you will have to build the implementation project of Graphene (in this case, Graphene-Walker).
-Execute the included build script to automatically run the necessary Maven commands(takes approximately 2 minutes).
+Execute the included build script to automatically run the necessary Maven commands (takes approximately 2 minutes).
 ```bash
 $ cd /Git/Graphene-Projects/graphene-walker/graphene-walker/
 $ ./graphene-walker/BuildAll.bat
