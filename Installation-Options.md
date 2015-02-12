@@ -1,0 +1,92 @@
+# Commonly overriden properties for system integrators
+--------------------
+This is a list of properties which can be overridden in CATALINA_HOME/conf/catalina.properties
+You can also override these as JVM arguments if you are not using Tomcat, using the -D notation.
+There are other options available, but changing them is usually not necessary.
+
+## Memory options
+* Xmx=8g 
+* Xms=2g
+
+## General options
+* graphene.application-name = "Graphene"
+* graphene.application-contact = "Sotera Defense Solutions, DFA"
+
+## Menu options
+* graphene.enable-experimental = false
+* graphene.enable-misc = false
+* graphene.settings-misc = true
+* graphene.admin-misc = true
+
+## Security options
+* security.loginurl = "/graphene/pub/login"
+* security.unauthorizedurl = "/graphene/infrastructure/pagedenied"
+* security.successurl = "/graphene/index"
+* security.redirecttosavedurl = true
+* graphene.enable-federated-login = false
+* tapestry.hmac-passphrase = "ad4c17c4ec6da4afe3aad15660abaf8e"
+
+## Generic Search options:
+* graphene.default-max-search-results ="200"
+
+## Generic graph generation options
+* graphene.enable-graph-query-path = false
+* graphene.enable-free-text-extraction = false
+
+## Userspace options
+* graphene.enable-delete-workspaces
+* graphene.enable-delete-users
+* graphene.enable-delete-groups
+* graphene.default-admin-account
+* graphene.default-admin-password
+* graphene.default-admin-email
+
+
+## ElasticSearch options
+### ElasticSearch general options
+* graphene.es-server = "http://myelasticsearchserver:9200/"
+* graphene.es-search-index = "mysearchIndex" 
+
+### ElasticSearch userspace
+* graphene.es-user-index=grapheneuser
+* graphene.es-group-index=graphenegroup
+* graphene.es-workspace-index=grapheneworkspace
+* graphene.es-usergroup-index=grapheneusergroup
+* graphene.es-userworkspace-index=grapheneuserworkspace
+* graphene.es-persisted-graph-index=graphenepersistedgraphs
+* graphene.es-persisted-graph-type=csgraph
+
+### ElasticSearch Logging settings 
+* graphene.es-logging-index=graphenelogging
+* graphene.es-logging-search-type=search
+* graphene.es-logging-graph-query-type=graphquery
+* graphene.es-logging-report-view-type=reportview
+* graphene.es-logging-export-type=export
+
+
+
+
+## NLP options
+* mitie.enabled = false
+* mitie.basic-auth = username:password
+* mitie.base-url=http://mitieserver/mitie
+
+
+
+
+## Report/Document view options
+* graphene.enable-tag-clouds = "false"
+	
+## If using a memory database
+* graphene.memorydb-maxIndexRecords = 0
+* graphene.memorydb-useMemDB = false
+* graphene.cache-file-location = "data/EntityRefCache.data"
+	
+## If using a SQL database
+* graphene.midtier-database-url = "jdbc\:mysql\://10.1.1.10/example"
+* graphene.midtier-database-username = "sa"
+* graphene.midtier-database-password = "password"
+* graphene.midtier2-database-url = "jdbc\:mysql\://10.1.1.11/example"
+* graphene.midtier2-database-username = "sa"
+* graphene.midtier2-database-password = "password"
+	
