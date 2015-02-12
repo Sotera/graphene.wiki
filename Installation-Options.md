@@ -32,6 +32,9 @@ There are other options available, but changing them is usually not necessary.
 ## Generic graph generation options
 * graphene.enable-graph-query-path = false
 * graphene.enable-free-text-extraction = false
+* graphene.default-graph-traversal-degree = 2
+* graphene.default-max-graph-nodes = 1000
+* graphene.default-max-graph-edges-per-node = 100
 
 ## Userspace options
 * graphene.enable-delete-workspaces = true
