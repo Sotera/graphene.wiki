@@ -13,6 +13,7 @@ You can follow the [[Quick Start Guide]] for a quick and easy installation or yo
 * [[REST End Points]]
 * [[Installing MSSQL dependency]]
 * [Installation Options](https://github.com/Sotera/graphene/wiki/Installation-Options)
+
 ### Cheat Sheets:
 * [HTML](https://github.com/Sotera/graphene/wiki/Cheat-Sheet-HTML)
 * [Maven](https://github.com/Sotera/graphene/wiki/Cheat-Sheet-Maven)
