@@ -49,8 +49,10 @@ There are other options available, but changing them is usually not necessary.
 ### ElasticSearch general options
 * graphene.es-server = http://myelasticsearchserver:9200/
 * graphene.es-search-index = mysearchIndex
+* graphene.es-enable-discovery=false
+* graphene.es-enable-multithreaded=false
 
-### ElasticSearch userspace
+### ElasticSearch userspace (note that elastic search index names MUST be lower case!!!!)
 * graphene.es-user-index = grapheneuser
 * graphene.es-group-index = graphenegroup
 * graphene.es-workspace-index = grapheneworkspace
