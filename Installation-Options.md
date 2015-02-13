@@ -25,7 +25,8 @@ There are other options available, but changing them is usually not necessary.
 * security.redirecttosavedurl = true
 * graphene.enable-federated-login = false
 * tapestry.hmac-passphrase = ad4c17c4ec6da4afe3aad15660abaf8e
-
+* graphene.enable-auto-login = false;
+* graphene.auto-login-name = "daniel"
 ## Generic Search options:
 * graphene.default-max-search-results =200
 
