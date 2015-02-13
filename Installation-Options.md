@@ -52,7 +52,8 @@ There are other options available, but changing them is usually not necessary.
 * graphene.es-enable-discovery=false
 * graphene.es-enable-multithreaded=false
 
-### ElasticSearch userspace (note that elastic search index names MUST be lower case!!!!)
+### ElasticSearch userspace 
+#### (note that elastic search index names MUST be lower case!!!!)
 * graphene.es-user-index = grapheneuser
 * graphene.es-group-index = graphenegroup
 * graphene.es-workspace-index = grapheneworkspace
