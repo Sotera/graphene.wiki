@@ -27,6 +27,8 @@ There are other options available, but changing them is usually not necessary.
 * tapestry.hmac-passphrase = ad4c17c4ec6da4afe3aad15660abaf8e
 * graphene.enable-auto-login = false;
 * graphene.auto-login-name = "daniel"
+* graphene.require-authentication = true
+
 ## Generic Search options:
 * graphene.default-max-search-results =200
 
@@ -38,9 +40,21 @@ There are other options available, but changing them is usually not necessary.
 * graphene.default-max-graph-edges-per-node = 100
 
 ## Userspace options
-* graphene.enable-delete-workspaces = true
+* graphene.enable-workspaces = true
 * graphene.enable-delete-users = true
+
+* graphene.enable-delete-workspaces = true
+* graphene.enable-delete-user-workspaces = true
+
 * graphene.enable-delete-groups = true
+* graphene.enable-delete-user-groups = true
+
+* graphene.enable-delete-roles =false
+* graphene.enable-delete-user-roles = true
+
+* graphene.enable-delete-logs = false
+* graphene.enable-delete-datasources = false
+
 * graphene.default-admin-account = admin
 * graphene.default-admin-password = adminPassword
 * graphene.default-admin-email admin@yourcompany.com
@@ -52,13 +66,17 @@ There are other options available, but changing them is usually not necessary.
 * graphene.es-search-index = mysearchIndex
 * graphene.es-enable-discovery=false
 * graphene.es-enable-multithreaded=false
+* graphene.es-read-delay-ms = 1000
+* graphene.es-default-timeout = 30s
 
 ### ElasticSearch userspace 
 #### (note that elastic search index names MUST be lower case!!!!)
 * graphene.es-user-index = grapheneuser
 * graphene.es-group-index = graphenegroup
-* graphene.es-workspace-index = grapheneworkspace
 * graphene.es-usergroup-index = grapheneusergroup
+* graphene.es-role-index = graphenerole
+* graphene.es-userrole-index = grapheneuserrole
+* graphene.es-workspace-index = grapheneworkspace
 * graphene.es-userworkspace-index = grapheneuserworkspace
 * graphene.es-persisted-graph-index = graphenepersistedgraphs
 * graphene.es-persisted-graph-type = csgraph
@@ -69,7 +87,7 @@ There are other options available, but changing them is usually not necessary.
 * graphene.es-logging-graph-query-type = graphquery
 * graphene.es-logging-report-view-type = reportview
 * graphene.es-logging-export-type = export
-
+* graphene.es-logging-user-login-type = userlogin
 
 
 
